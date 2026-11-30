@@ -1,4 +1,23 @@
-# Cardápio Online 🍕
+<div align="center">
+
+<img src="./assets/portfolio-banner.svg" width="100%" alt="CARDÁPIO DIGITAL"/>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&style=for-the-badge)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&style=for-the-badge)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&style=for-the-badge)
+
+**Cardápio responsivo com categorias, variações, carrinho e finalização de pedidos pelo WhatsApp. Sem backend obrigatório.**
+
+</div>
+
+## Visão geral do fluxo
+
+```text
+Cardápio → Carrinho → Dados do cliente → WhatsApp
+```
+
+---
 
 Um cardápio digital simples, rápido e responsivo, pensado para qualquer restaurante, pizzaria, lanchonete ou bar que queira receber pedidos direto pelo WhatsApp — sem taxas de marketplace, sem backend obrigatório e sem complicação.
 
